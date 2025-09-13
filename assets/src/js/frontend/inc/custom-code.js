@@ -1,0 +1,1 @@
+console.log('this is your theme frontend js');

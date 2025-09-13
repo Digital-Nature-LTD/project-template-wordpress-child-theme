@@ -1,0 +1,7 @@
+@use '../config/variables';
+
+@media (max-width: #{variables.$breakpoint-tablet}) {
+    .hide-on-mobile {
+        display: none !important;
+    }
+}

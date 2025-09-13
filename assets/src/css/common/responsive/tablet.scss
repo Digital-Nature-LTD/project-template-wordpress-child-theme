@@ -1,0 +1,7 @@
+@use '../config/variables';
+
+@media (max-width: #{variables.$breakpoint-desktop}) {
+    .hide-on-tablet {
+        display: none !important;
+    }
+}

@@ -1,0 +1,34 @@
+{
+  "name": "@digital-nature-ltd/wordpress-theme-rollup",
+  "description": "A simple wordpress theme rollup config to reduce the number of includes",
+  "version": "1.0.0",
+  "license": "MIT",
+  "author": {
+    "email": "gareth@digital-nature.co.uk",
+    "name": "Gareth Midwood"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Digital-Nature-LTD/project-template-wordpress-child-theme.git"
+  },
+  "bugs": {
+    "url": "https://github.com/Digital-Nature-LTD/project-template-wordpress-child-theme/issues"
+  },
+  "homepage": "https://www.digital-nature.co.uk/",
+  "keywords": [],
+  "type": "module",
+  "scripts": {
+    "watch": "node modules/runSassFromConfig.mjs --config .sass.json --watch",
+    "css": "node modules/runSassFromConfig.mjs --config .sass.json",
+    "build:rollup": "rollup -c",
+    "build": "npm run css"
+  },
+  "devDependencies": {
+    "@rollup/plugin-commonjs": "^28.0.6",
+    "@rollup/plugin-legacy": "^3.0.2",
+    "rollup": "^4.44.2",
+    "rtlcss": "^4.3.0",
+    "sass": "^1.89.2",
+    "uglify-js": "^3.19.3"
+  }
+}

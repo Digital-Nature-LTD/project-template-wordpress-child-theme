@@ -1,0 +1,25 @@
+/** Variables **/
+@use "variables.css";
+@use "config/css-variables.scss";
+
+/** Core styles **/
+@use "layout.css";
+@use "typography.css";
+
+/** Responsive styles **/
+@use "responsive/mobile.scss";
+@use "responsive/tablet.scss";
+
+/** Components **/
+//@use "components/cover.css";
+//@use "components/details.css";
+//@use "components/grid.css";
+//@use "components/list.css";
+//@use "components/nav.scss";
+
+/** Patterns **/
+//@use "patterns/the-name-of-a-pattern-you-made.scss";
+
+/** Pages **/
+//@use "pages/home.scss";
+//@use "pages/about/who-are-we.scss";
