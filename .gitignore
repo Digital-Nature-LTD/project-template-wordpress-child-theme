@@ -1,6 +1,7 @@
 vendor
 node_modules
 .idea
+.sass-cache
 
 thistheme-editor.js
 thistheme-editor.js.map
