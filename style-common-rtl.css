@@ -58,6 +58,76 @@
   }
 }
 /** Core styles **/
+/** CSS Properties **/
+@media (max-width: 64rem) {
+  .no-aspect-ratio-mobile {
+    aspect-ratio: unset !important;
+  }
+}
+@media (max-width: 45rem) {
+  .padding-none-mobile {
+    padding: 0;
+  }
+  .padding-l-none-mobile {
+    padding-right: 0;
+  }
+  .padding-r-none-mobile {
+    padding-left: 0;
+  }
+  .padding-t-none-mobile {
+    padding-top: 0;
+  }
+  .padding-b-none-mobile {
+    padding-bottom: 0;
+  }
+  .padding-none-mobile-important {
+    padding: 0 !important;
+  }
+  .padding-l-none-mobile-important {
+    padding-right: 0 !important;
+  }
+  .padding-r-none-mobile-important {
+    padding-left: 0 !important;
+  }
+  .padding-t-none-mobile-important {
+    padding-top: 0 !important;
+  }
+  .padding-b-none-mobile-important {
+    padding-bottom: 0 !important;
+  }
+}
+@media (max-width: 64rem) {
+  .padding-none-tablet {
+    padding: 0;
+  }
+  .padding-l-none-tablet {
+    padding-right: 0;
+  }
+  .padding-r-none-tablet {
+    padding-left: 0;
+  }
+  .padding-t-none-tablet {
+    padding-top: 0;
+  }
+  .padding-b-none-tablet {
+    padding-bottom: 0;
+  }
+  .padding-none-tablet-important {
+    padding: 0 !important;
+  }
+  .padding-l-none-tablet-important {
+    padding-right: 0 !important;
+  }
+  .padding-r-none-tablet-important {
+    padding-left: 0 !important;
+  }
+  .padding-t-none-tablet-important {
+    padding-top: 0 !important;
+  }
+  .padding-b-none-tablet-important {
+    padding-bottom: 0 !important;
+  }
+}
 /** Responsive styles **/
 @media (max-width: 45rem) {
   .hide-on-mobile {

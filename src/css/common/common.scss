@@ -6,6 +6,10 @@
 @use "layout.css";
 @use "typography.css";
 
+/** CSS Properties **/
+@use "properties/aspect-ratio.scss";
+@use "properties/padding.scss";
+
 /** Responsive styles **/
 @use "responsive/mobile.scss";
 @use "responsive/tablet.scss";
