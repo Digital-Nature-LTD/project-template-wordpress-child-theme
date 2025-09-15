@@ -65,6 +65,70 @@
   }
 }
 @media (max-width: 45rem) {
+  .margin-none-mobile {
+    margin: 0;
+  }
+  .margin-l-none-mobile {
+    margin-right: 0;
+  }
+  .margin-r-none-mobile {
+    margin-left: 0;
+  }
+  .margin-t-none-mobile {
+    margin-top: 0;
+  }
+  .margin-b-none-mobile {
+    margin-bottom: 0;
+  }
+  .margin-none-mobile-important {
+    margin: 0 !important;
+  }
+  .margin-l-none-mobile-important {
+    margin-right: 0 !important;
+  }
+  .margin-r-none-mobile-important {
+    margin-left: 0 !important;
+  }
+  .margin-t-none-mobile-important {
+    margin-top: 0 !important;
+  }
+  .margin-b-none-mobile-important {
+    margin-bottom: 0 !important;
+  }
+}
+@media (max-width: 64rem) {
+  .margin-none-tablet {
+    margin: 0;
+  }
+  .margin-l-none-tablet {
+    margin-right: 0;
+  }
+  .margin-r-none-tablet {
+    margin-left: 0;
+  }
+  .margin-t-none-tablet {
+    margin-top: 0;
+  }
+  .margin-b-none-tablet {
+    margin-bottom: 0;
+  }
+  .margin-none-tablet-important {
+    margin: 0 !important;
+  }
+  .margin-l-none-tablet-important {
+    margin-right: 0 !important;
+  }
+  .margin-r-none-tablet-important {
+    margin-left: 0 !important;
+  }
+  .margin-t-none-tablet-important {
+    margin-top: 0 !important;
+  }
+  .margin-b-none-tablet-important {
+    margin-bottom: 0 !important;
+  }
+}
+@media (max-width: 45rem) {
   .padding-none-mobile {
     padding: 0;
   }
@@ -140,5 +204,28 @@
   }
 }
 /** Components **/
+/** HAMBURGER MENU BREAKPOINT **/
+/* Revert core styles at default breakpoint */
+@media (min-width: 600px) {
+  /* Keep hiding the expanded menu */
+  .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) {
+    display: none;
+  }
+  /* Keep showing the button to open the menu */
+  .wp-block-navigation__responsive-container-open:not(.always-shown) {
+    display: flex;
+  }
+}
+/** Apply the styles on anything smaller than large desktop */
+@media (min-width: 70rem) {
+  /* Show the expanded menu */
+  .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) {
+    display: block;
+  }
+  /* Hide the button to open the menu */
+  .wp-block-navigation__responsive-container-open:not(.always-shown) {
+    display: none;
+  }
+}
 /** Patterns **/
 /** Pages **/

@@ -1,0 +1,86 @@
+@use "../config/variables.scss" as variables;
+
+@media (max-width: #{variables.$breakpoint-tablet}) {
+    .margin-none-mobile {
+        margin: 0;
+    }
+
+    .margin-l-none-mobile {
+        margin-left: 0;
+    }
+
+    .margin-r-none-mobile {
+        margin-right: 0;
+    }
+
+    .margin-t-none-mobile {
+        margin-top: 0;
+    }
+
+    .margin-b-none-mobile {
+        margin-bottom: 0;
+    }
+
+    .margin-none-mobile-important {
+        margin: 0 !important;
+    }
+
+    .margin-l-none-mobile-important {
+        margin-left: 0 !important;
+    }
+
+    .margin-r-none-mobile-important {
+        margin-right: 0 !important;
+    }
+
+    .margin-t-none-mobile-important {
+        margin-top: 0 !important;
+    }
+
+    .margin-b-none-mobile-important {
+        margin-bottom: 0 !important;
+    }
+}
+
+
+@media (max-width: #{variables.$breakpoint-desktop}) {
+    .margin-none-tablet {
+        margin: 0;
+    }
+
+    .margin-l-none-tablet {
+        margin-left: 0;
+    }
+
+    .margin-r-none-tablet {
+        margin-right: 0;
+    }
+
+    .margin-t-none-tablet {
+        margin-top: 0;
+    }
+
+    .margin-b-none-tablet {
+        margin-bottom: 0;
+    }
+
+    .margin-none-tablet-important {
+        margin: 0 !important;
+    }
+
+    .margin-l-none-tablet-important {
+        margin-left: 0 !important;
+    }
+
+    .margin-r-none-tablet-important {
+        margin-right: 0 !important;
+    }
+
+    .margin-t-none-tablet-important {
+        margin-top: 0 !important;
+    }
+
+    .margin-b-none-tablet-important {
+        margin-bottom: 0 !important;
+    }
+}
