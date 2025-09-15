@@ -1,3 +1,6 @@
 vendor
 node_modules
 .idea
+
+thistheme-editor.js
+thistheme-frontend.js
