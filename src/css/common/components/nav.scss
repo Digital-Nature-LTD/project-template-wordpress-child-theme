@@ -1,0 +1,28 @@
+@use '../config/variables';
+
+/** HAMBURGER MENU BREAKPOINT **/
+/* Revert core styles at default breakpoint */
+@media (min-width: #{variables.$wordpress-default-breakpoint-mobile-nav}) {
+    /* Keep hiding the expanded menu */
+    .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) {
+        display: none;
+    }
+
+    /* Keep showing the button to open the menu */
+    .wp-block-navigation__responsive-container-open:not(.always-shown) {
+        display: flex;
+    }
+}
+
+/** Apply the styles on anything smaller than large desktop */
+@media (min-width: #{variables.$breakpoint-desktop-large}) {
+    /* Show the expanded menu */
+    .wp-block-navigation__responsive-container:not(.hidden-by-default):not(.is-menu-open) {
+        display: block;
+    }
+
+    /* Hide the button to open the menu */
+    .wp-block-navigation__responsive-container-open:not(.always-shown) {
+        display: none;
+    }
+}
