@@ -26,3 +26,14 @@
         display: none;
     }
 }
+
+/** FULL SIZE NAV - CHANGES DIRECTION OF SUB SUBMENU ITEMS FROM POPPING OUT LEFT TO POPPING OUT RIGHT **/
+@media (min-width: #{variables.$wordpress-default-breakpoint-tablet-nav}) {
+    .wp-block-navigation.items-justified-right .wp-block-navigation__container .has-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container,
+    .wp-block-navigation.items-justified-right .wp-block-page-list > .has-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container,
+    .wp-block-navigation.items-justified-space-between .wp-block-page-list > .has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container,
+    .wp-block-navigation.items-justified-space-between > .wp-block-navigation__container > .has-child:last-child .wp-block-navigation__submenu-container .wp-block-navigation__submenu-container {
+        left: 100%;
+        right: auto;
+    }
+}
